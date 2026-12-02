@@ -8,7 +8,7 @@ window.LIVE_OVERRIDES = {
     "eventEnd": "2026-11-20",
     "source": "www.fwwb.org.cn",
     "official": "http://www.fwwb.org.cn",
-    "fetchedAt": "2026-12-01T11:04:56.307Z"
+    "fetchedAt": "2026-12-02T17:43:03.191Z"
   },
   "60": {
     "regStart": null,
@@ -17,7 +17,7 @@ window.LIVE_OVERRIDES = {
     "eventEnd": "2026-06-03",
     "source": "www.robomaster.com",
     "official": "https://www.robomaster.com",
-    "fetchedAt": "2026-12-01T11:05:02.323Z"
+    "fetchedAt": "2026-12-02T17:43:11.682Z"
   },
   "62": {
     "regStart": null,
@@ -26,16 +26,16 @@ window.LIVE_OVERRIDES = {
     "eventEnd": "2026-09-24",
     "source": "www.jienengjianpai.org",
     "official": "http://www.jienengjianpai.org",
-    "fetchedAt": "2026-12-01T11:05:03.284Z"
+    "fetchedAt": "2026-12-02T17:43:11.634Z"
   },
   "90": {
     "regStart": null,
     "regEnd": null,
-    "eventStart": "2026-11-24",
-    "eventEnd": "2026-12-01",
+    "eventStart": "2026-11-27",
+    "eventEnd": "2026-12-02",
     "source": "www.sun-ada.net",
     "official": "https://www.sun-ada.net",
-    "fetchedAt": "2026-12-01T11:05:05.161Z"
+    "fetchedAt": "2026-12-02T17:43:13.047Z"
   },
   "92": {
     "regStart": null,
@@ -44,7 +44,7 @@ window.LIVE_OVERRIDES = {
     "eventEnd": "2027-05-05",
     "source": "www.ncda.org.cn",
     "official": "https://www.ncda.org.cn",
-    "fetchedAt": "2026-12-01T11:05:07.153Z"
+    "fetchedAt": "2026-12-02T17:43:15.792Z"
   },
   "106": {
     "regStart": null,
@@ -53,16 +53,16 @@ window.LIVE_OVERRIDES = {
     "eventEnd": "2026-09-10",
     "source": "www.mcm.edu.cn",
     "official": "https://www.mcm.edu.cn",
-    "fetchedAt": "2026-12-01T11:05:05.648Z"
+    "fetchedAt": "2026-12-02T17:43:14.124Z"
   },
   "171": {
     "regStart": null,
     "regEnd": null,
-    "eventStart": "2026-11-24",
-    "eventEnd": "2026-12-01",
+    "eventStart": "2026-11-27",
+    "eventEnd": "2026-12-02",
     "source": "www.sun-ada.net",
     "official": "https://www.sun-ada.net",
-    "fetchedAt": "2026-12-01T11:05:20.780Z"
+    "fetchedAt": "2026-12-02T17:43:23.834Z"
   },
   "178": {
     "regStart": null,
@@ -71,10 +71,10 @@ window.LIVE_OVERRIDES = {
     "eventEnd": "2026-10-20",
     "source": "cy.ncss.cn",
     "official": "https://cy.ncss.cn",
-    "fetchedAt": "2026-12-01T11:05:22.393Z"
+    "fetchedAt": "2026-12-02T17:43:28.612Z"
   },
   "_meta": {
-    "fetchedAt": "2026-12-01T11:05:22.513Z",
+    "fetchedAt": "2026-12-02T17:43:28.732Z",
     "crawled": 31,
     "live": 8,
     "keptPrevious": 0,
