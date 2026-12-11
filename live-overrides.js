@@ -8,7 +8,7 @@ window.LIVE_OVERRIDES = {
     "eventEnd": "2026-12-09",
     "source": "www.clpp.org.cn",
     "official": "https://www.clpp.org.cn",
-    "fetchedAt": "2026-12-10T10:39:00.299Z"
+    "fetchedAt": "2026-12-11T11:41:44.118Z"
   },
   "35": {
     "regStart": "2026-08-24",
@@ -17,7 +17,7 @@ window.LIVE_OVERRIDES = {
     "eventEnd": "2026-11-20",
     "source": "www.fwwb.org.cn",
     "official": "http://www.fwwb.org.cn",
-    "fetchedAt": "2026-12-10T10:39:04.325Z"
+    "fetchedAt": "2026-12-11T11:41:47.950Z"
   },
   "60": {
     "regStart": null,
@@ -26,16 +26,7 @@ window.LIVE_OVERRIDES = {
     "eventEnd": "2026-06-03",
     "source": "www.robomaster.com",
     "official": "https://www.robomaster.com",
-    "fetchedAt": "2026-12-10T10:39:09.696Z"
-  },
-  "62": {
-    "regStart": null,
-    "regEnd": null,
-    "eventStart": "2026-09-24",
-    "eventEnd": "2026-09-24",
-    "source": "www.jienengjianpai.org",
-    "official": "http://www.jienengjianpai.org",
-    "fetchedAt": "2026-12-10T10:39:09.089Z"
+    "fetchedAt": "2026-12-11T11:41:54.992Z"
   },
   "90": {
     "regStart": null,
@@ -44,7 +35,7 @@ window.LIVE_OVERRIDES = {
     "eventEnd": "2026-12-04",
     "source": "www.sun-ada.net",
     "official": "https://www.sun-ada.net",
-    "fetchedAt": "2026-12-10T10:39:10.550Z"
+    "fetchedAt": "2026-12-11T11:41:54.716Z"
   },
   "92": {
     "regStart": null,
@@ -53,7 +44,7 @@ window.LIVE_OVERRIDES = {
     "eventEnd": "2027-05-05",
     "source": "www.ncda.org.cn",
     "official": "https://www.ncda.org.cn",
-    "fetchedAt": "2026-12-10T10:39:12.782Z"
+    "fetchedAt": "2026-12-11T11:41:57.181Z"
   },
   "171": {
     "regStart": null,
@@ -62,7 +53,7 @@ window.LIVE_OVERRIDES = {
     "eventEnd": "2026-12-04",
     "source": "www.sun-ada.net",
     "official": "https://www.sun-ada.net",
-    "fetchedAt": "2026-12-10T10:39:22.377Z"
+    "fetchedAt": "2026-12-11T11:42:06.933Z"
   },
   "178": {
     "regStart": null,
@@ -71,12 +62,12 @@ window.LIVE_OVERRIDES = {
     "eventEnd": "2026-10-20",
     "source": "cy.ncss.cn",
     "official": "https://cy.ncss.cn",
-    "fetchedAt": "2026-12-10T10:39:29.399Z"
+    "fetchedAt": "2026-12-11T11:42:12.355Z"
   },
   "_meta": {
-    "fetchedAt": "2026-12-10T10:39:29.520Z",
+    "fetchedAt": "2026-12-11T11:42:12.476Z",
     "crawled": 31,
-    "live": 8,
+    "live": 7,
     "keptPrevious": 0,
     "note": "由 GitHub Actions 定时抓取各竞赛官网自动生成；标注「官网实时」的赛事时间为自动抓取结果，请以官网公告为准。"
   }
