@@ -8,7 +8,7 @@ window.LIVE_OVERRIDES = {
     "eventEnd": "2026-12-09",
     "source": "www.clpp.org.cn",
     "official": "https://www.clpp.org.cn",
-    "fetchedAt": "2026-12-12T11:55:51.332Z"
+    "fetchedAt": "2026-12-13T09:44:02.215Z"
   },
   "35": {
     "regStart": "2026-08-24",
@@ -17,7 +17,7 @@ window.LIVE_OVERRIDES = {
     "eventEnd": "2026-11-20",
     "source": "www.fwwb.org.cn",
     "official": "http://www.fwwb.org.cn",
-    "fetchedAt": "2026-12-12T11:55:55.823Z"
+    "fetchedAt": "2026-12-13T09:44:04.139Z"
   },
   "60": {
     "regStart": null,
@@ -26,7 +26,7 @@ window.LIVE_OVERRIDES = {
     "eventEnd": "2026-06-03",
     "source": "www.robomaster.com",
     "official": "https://www.robomaster.com",
-    "fetchedAt": "2026-12-12T11:56:03.587Z"
+    "fetchedAt": "2026-12-13T09:44:09.610Z"
   },
   "62": {
     "regStart": null,
@@ -35,7 +35,7 @@ window.LIVE_OVERRIDES = {
     "eventEnd": "2026-09-24",
     "source": "www.jienengjianpai.org",
     "official": "http://www.jienengjianpai.org",
-    "fetchedAt": "2026-12-12T11:55:59.631Z"
+    "fetchedAt": "2026-12-13T09:44:09.506Z"
   },
   "90": {
     "regStart": null,
@@ -44,7 +44,7 @@ window.LIVE_OVERRIDES = {
     "eventEnd": "2026-12-04",
     "source": "www.sun-ada.net",
     "official": "https://www.sun-ada.net",
-    "fetchedAt": "2026-12-12T11:56:02.523Z"
+    "fetchedAt": "2026-12-13T09:44:15.316Z"
   },
   "92": {
     "regStart": null,
@@ -53,16 +53,7 @@ window.LIVE_OVERRIDES = {
     "eventEnd": "2027-05-05",
     "source": "www.ncda.org.cn",
     "official": "https://www.ncda.org.cn",
-    "fetchedAt": "2026-12-12T11:56:08.670Z"
-  },
-  "106": {
-    "regStart": null,
-    "regEnd": null,
-    "eventStart": "2026-09-10",
-    "eventEnd": "2026-09-10",
-    "source": "www.mcm.edu.cn",
-    "official": "https://www.mcm.edu.cn",
-    "fetchedAt": "2026-12-12T11:56:06.182Z"
+    "fetchedAt": "2026-12-13T09:44:15.224Z"
   },
   "171": {
     "regStart": null,
@@ -71,7 +62,7 @@ window.LIVE_OVERRIDES = {
     "eventEnd": "2026-12-04",
     "source": "www.sun-ada.net",
     "official": "https://www.sun-ada.net",
-    "fetchedAt": "2026-12-12T11:56:23.222Z"
+    "fetchedAt": "2026-12-13T09:44:29.553Z"
   },
   "178": {
     "regStart": null,
@@ -80,12 +71,12 @@ window.LIVE_OVERRIDES = {
     "eventEnd": "2026-10-20",
     "source": "cy.ncss.cn",
     "official": "https://cy.ncss.cn",
-    "fetchedAt": "2026-12-12T11:56:29.347Z"
+    "fetchedAt": "2026-12-13T09:44:39.463Z"
   },
   "_meta": {
-    "fetchedAt": "2026-12-12T11:56:29.467Z",
+    "fetchedAt": "2026-12-13T09:44:39.584Z",
     "crawled": 31,
-    "live": 9,
+    "live": 8,
     "keptPrevious": 0,
     "note": "由 GitHub Actions 定时抓取各竞赛官网自动生成；标注「官网实时」的赛事时间为自动抓取结果，请以官网公告为准。"
   }
