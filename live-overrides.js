@@ -8,7 +8,7 @@ window.LIVE_OVERRIDES = {
     "eventEnd": "2026-12-09",
     "source": "www.clpp.org.cn",
     "official": "https://www.clpp.org.cn",
-    "fetchedAt": "2026-12-13T09:44:02.215Z"
+    "fetchedAt": "2026-12-14T10:07:20.334Z"
   },
   "35": {
     "regStart": "2026-08-24",
@@ -17,7 +17,7 @@ window.LIVE_OVERRIDES = {
     "eventEnd": "2026-11-20",
     "source": "www.fwwb.org.cn",
     "official": "http://www.fwwb.org.cn",
-    "fetchedAt": "2026-12-13T09:44:04.139Z"
+    "fetchedAt": "2026-12-14T10:07:23.224Z"
   },
   "60": {
     "regStart": null,
@@ -26,7 +26,7 @@ window.LIVE_OVERRIDES = {
     "eventEnd": "2026-06-03",
     "source": "www.robomaster.com",
     "official": "https://www.robomaster.com",
-    "fetchedAt": "2026-12-13T09:44:09.610Z"
+    "fetchedAt": "2026-12-14T10:07:29.707Z"
   },
   "62": {
     "regStart": null,
@@ -35,7 +35,7 @@ window.LIVE_OVERRIDES = {
     "eventEnd": "2026-09-24",
     "source": "www.jienengjianpai.org",
     "official": "http://www.jienengjianpai.org",
-    "fetchedAt": "2026-12-13T09:44:09.506Z"
+    "fetchedAt": "2026-12-14T10:07:28.937Z"
   },
   "90": {
     "regStart": null,
@@ -44,7 +44,7 @@ window.LIVE_OVERRIDES = {
     "eventEnd": "2026-12-04",
     "source": "www.sun-ada.net",
     "official": "https://www.sun-ada.net",
-    "fetchedAt": "2026-12-13T09:44:15.316Z"
+    "fetchedAt": "2026-12-14T10:07:27.937Z"
   },
   "92": {
     "regStart": null,
@@ -53,7 +53,7 @@ window.LIVE_OVERRIDES = {
     "eventEnd": "2027-05-05",
     "source": "www.ncda.org.cn",
     "official": "https://www.ncda.org.cn",
-    "fetchedAt": "2026-12-13T09:44:15.224Z"
+    "fetchedAt": "2026-12-14T10:07:30.744Z"
   },
   "171": {
     "regStart": null,
@@ -62,7 +62,7 @@ window.LIVE_OVERRIDES = {
     "eventEnd": "2026-12-04",
     "source": "www.sun-ada.net",
     "official": "https://www.sun-ada.net",
-    "fetchedAt": "2026-12-13T09:44:29.553Z"
+    "fetchedAt": "2026-12-14T10:07:48.718Z"
   },
   "178": {
     "regStart": null,
@@ -71,10 +71,10 @@ window.LIVE_OVERRIDES = {
     "eventEnd": "2026-10-20",
     "source": "cy.ncss.cn",
     "official": "https://cy.ncss.cn",
-    "fetchedAt": "2026-12-13T09:44:39.463Z"
+    "fetchedAt": "2026-12-14T10:07:50.882Z"
   },
   "_meta": {
-    "fetchedAt": "2026-12-13T09:44:39.584Z",
+    "fetchedAt": "2026-12-14T10:07:56.347Z",
     "crawled": 31,
     "live": 8,
     "keptPrevious": 0,
