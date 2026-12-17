@@ -8,7 +8,7 @@ window.LIVE_OVERRIDES = {
     "eventEnd": "2026-12-07",
     "source": "www.clpp.org.cn",
     "official": "https://www.clpp.org.cn",
-    "fetchedAt": "2026-12-16T09:55:52.358Z"
+    "fetchedAt": "2026-12-17T02:40:36.895Z"
   },
   "35": {
     "regStart": "2026-08-24",
@@ -17,7 +17,7 @@ window.LIVE_OVERRIDES = {
     "eventEnd": "2026-11-20",
     "source": "www.fwwb.org.cn",
     "official": "http://www.fwwb.org.cn",
-    "fetchedAt": "2026-12-16T09:55:55.994Z"
+    "fetchedAt": "2026-12-17T02:40:38.010Z"
   },
   "60": {
     "regStart": null,
@@ -26,7 +26,7 @@ window.LIVE_OVERRIDES = {
     "eventEnd": "2026-06-03",
     "source": "www.robomaster.com",
     "official": "https://www.robomaster.com",
-    "fetchedAt": "2026-12-16T09:56:00.139Z"
+    "fetchedAt": "2026-12-17T02:40:45.671Z"
   },
   "62": {
     "regStart": null,
@@ -35,7 +35,7 @@ window.LIVE_OVERRIDES = {
     "eventEnd": "2026-09-24",
     "source": "www.jienengjianpai.org",
     "official": "http://www.jienengjianpai.org",
-    "fetchedAt": "2026-12-16T09:55:59.275Z"
+    "fetchedAt": "2026-12-17T02:40:42.053Z"
   },
   "90": {
     "regStart": null,
@@ -44,7 +44,7 @@ window.LIVE_OVERRIDES = {
     "eventEnd": "2026-12-04",
     "source": "www.sun-ada.net",
     "official": "https://www.sun-ada.net",
-    "fetchedAt": "2026-12-16T09:56:02.094Z"
+    "fetchedAt": "2026-12-17T02:40:47.127Z"
   },
   "92": {
     "regStart": null,
@@ -53,7 +53,7 @@ window.LIVE_OVERRIDES = {
     "eventEnd": "2027-05-05",
     "source": "www.ncda.org.cn",
     "official": "https://www.ncda.org.cn",
-    "fetchedAt": "2026-12-16T09:56:03.074Z"
+    "fetchedAt": "2026-12-17T02:40:46.563Z"
   },
   "171": {
     "regStart": null,
@@ -62,10 +62,10 @@ window.LIVE_OVERRIDES = {
     "eventEnd": "2026-12-04",
     "source": "www.sun-ada.net",
     "official": "https://www.sun-ada.net",
-    "fetchedAt": "2026-12-16T09:56:08.191Z"
+    "fetchedAt": "2026-12-17T02:41:04.637Z"
   },
   "_meta": {
-    "fetchedAt": "2026-12-16T09:56:14.221Z",
+    "fetchedAt": "2026-12-17T02:41:12.790Z",
     "crawled": 31,
     "live": 7,
     "keptPrevious": 0,
