@@ -8,7 +8,7 @@ window.LIVE_OVERRIDES = {
     "eventEnd": "2026-12-07",
     "source": "www.clpp.org.cn",
     "official": "https://www.clpp.org.cn",
-    "fetchedAt": "2026-12-19T01:30:14.215Z"
+    "fetchedAt": "2026-12-20T01:18:01.390Z"
   },
   "35": {
     "regStart": "2026-08-24",
@@ -17,7 +17,7 @@ window.LIVE_OVERRIDES = {
     "eventEnd": "2026-11-20",
     "source": "www.fwwb.org.cn",
     "official": "http://www.fwwb.org.cn",
-    "fetchedAt": "2026-12-19T01:30:14.676Z"
+    "fetchedAt": "2026-12-20T01:18:02.896Z"
   },
   "62": {
     "regStart": null,
@@ -26,7 +26,7 @@ window.LIVE_OVERRIDES = {
     "eventEnd": "2026-09-24",
     "source": "www.jienengjianpai.org",
     "official": "http://www.jienengjianpai.org",
-    "fetchedAt": "2026-12-19T01:30:19.822Z"
+    "fetchedAt": "2026-12-20T01:18:07.782Z"
   },
   "92": {
     "regStart": null,
@@ -35,7 +35,7 @@ window.LIVE_OVERRIDES = {
     "eventEnd": "2027-05-05",
     "source": "www.ncda.org.cn",
     "official": "https://www.ncda.org.cn",
-    "fetchedAt": "2026-12-19T01:30:23.526Z"
+    "fetchedAt": "2026-12-20T01:18:11.052Z"
   },
   "106": {
     "regStart": null,
@@ -44,10 +44,10 @@ window.LIVE_OVERRIDES = {
     "eventEnd": "2026-09-10",
     "source": "www.mcm.edu.cn",
     "official": "https://www.mcm.edu.cn",
-    "fetchedAt": "2026-12-19T01:30:25.475Z"
+    "fetchedAt": "2026-12-20T01:18:11.554Z"
   },
   "_meta": {
-    "fetchedAt": "2026-12-19T01:30:37.181Z",
+    "fetchedAt": "2026-12-20T01:18:36.595Z",
     "crawled": 31,
     "live": 5,
     "keptPrevious": 0,
