@@ -8,7 +8,7 @@ window.LIVE_OVERRIDES = {
     "eventEnd": "2026-12-08",
     "source": "www.clpp.org.cn",
     "official": "https://www.clpp.org.cn",
-    "fetchedAt": "2026-12-24T02:52:23.771Z"
+    "fetchedAt": "2026-12-25T02:42:58.048Z"
   },
   "35": {
     "regStart": "2026-08-24",
@@ -17,7 +17,16 @@ window.LIVE_OVERRIDES = {
     "eventEnd": "2026-12-23",
     "source": "www.fwwb.org.cn",
     "official": "http://www.fwwb.org.cn",
-    "fetchedAt": "2026-12-24T02:52:24.534Z"
+    "fetchedAt": "2026-12-25T02:42:58.492Z"
+  },
+  "62": {
+    "regStart": null,
+    "regEnd": null,
+    "eventStart": "2026-09-24",
+    "eventEnd": "2026-09-24",
+    "source": "www.jienengjianpai.org",
+    "official": "http://www.jienengjianpai.org",
+    "fetchedAt": "2026-12-25T02:43:02.754Z"
   },
   "92": {
     "regStart": null,
@@ -26,12 +35,12 @@ window.LIVE_OVERRIDES = {
     "eventEnd": "2027-05-05",
     "source": "www.ncda.org.cn",
     "official": "https://www.ncda.org.cn",
-    "fetchedAt": "2026-12-24T02:52:34.174Z"
+    "fetchedAt": "2026-12-25T02:43:07.680Z"
   },
   "_meta": {
-    "fetchedAt": "2026-12-24T02:52:51.473Z",
+    "fetchedAt": "2026-12-25T02:43:30.417Z",
     "crawled": 31,
-    "live": 3,
+    "live": 4,
     "keptPrevious": 0,
     "note": "由 GitHub Actions 定时抓取各竞赛官网自动生成；标注「官网实时」的赛事时间为自动抓取结果，请以官网公告为准。"
   }
