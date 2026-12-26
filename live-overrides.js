@@ -8,7 +8,7 @@ window.LIVE_OVERRIDES = {
     "eventEnd": "2026-12-08",
     "source": "www.clpp.org.cn",
     "official": "https://www.clpp.org.cn",
-    "fetchedAt": "2026-12-25T02:42:58.048Z"
+    "fetchedAt": "2026-12-26T02:31:01.452Z"
   },
   "35": {
     "regStart": "2026-08-24",
@@ -17,7 +17,7 @@ window.LIVE_OVERRIDES = {
     "eventEnd": "2026-12-23",
     "source": "www.fwwb.org.cn",
     "official": "http://www.fwwb.org.cn",
-    "fetchedAt": "2026-12-25T02:42:58.492Z"
+    "fetchedAt": "2026-12-26T02:31:02.354Z"
   },
   "62": {
     "regStart": null,
@@ -26,7 +26,7 @@ window.LIVE_OVERRIDES = {
     "eventEnd": "2026-09-24",
     "source": "www.jienengjianpai.org",
     "official": "http://www.jienengjianpai.org",
-    "fetchedAt": "2026-12-25T02:43:02.754Z"
+    "fetchedAt": "2026-12-26T02:31:06.559Z"
   },
   "92": {
     "regStart": null,
@@ -35,10 +35,10 @@ window.LIVE_OVERRIDES = {
     "eventEnd": "2027-05-05",
     "source": "www.ncda.org.cn",
     "official": "https://www.ncda.org.cn",
-    "fetchedAt": "2026-12-25T02:43:07.680Z"
+    "fetchedAt": "2026-12-26T02:31:14.053Z"
   },
   "_meta": {
-    "fetchedAt": "2026-12-25T02:43:30.417Z",
+    "fetchedAt": "2026-12-26T02:31:28.433Z",
     "crawled": 31,
     "live": 4,
     "keptPrevious": 0,
