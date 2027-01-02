@@ -8,10 +8,10 @@ window.LIVE_OVERRIDES = {
     "eventEnd": "2027-05-05",
     "source": "www.ncda.org.cn",
     "official": "https://www.ncda.org.cn",
-    "fetchedAt": "2027-01-01T03:01:26.596Z"
+    "fetchedAt": "2027-01-02T02:49:25.416Z"
   },
   "_meta": {
-    "fetchedAt": "2027-01-01T03:01:56.639Z",
+    "fetchedAt": "2027-01-02T02:49:50.526Z",
     "crawled": 31,
     "live": 1,
     "keptPrevious": 0,
